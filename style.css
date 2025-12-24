@@ -1,0 +1,25 @@
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 12px;
+}
+
+.h1-main {
+    display: inline;
+    background-color: burlywood;
+    padding: 8px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.list-ul {
+display: block;
+background-color: bisque;
+}
+
+.li-link {
+    padding: 6px;
+    border: 12px solid white;
+    font-family: 'Courier New', Courier, monospace;
+}
